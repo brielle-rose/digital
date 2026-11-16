@@ -26,7 +26,6 @@ html {
 }
 
 
-
 body {
     background: var(--cream);
     color: var(--text);
@@ -567,7 +566,7 @@ p {
     border-radius: 14px;
 }
 
-.story-card h3 {
+h3 {
     margin-bottom: 8px;
 }
 
